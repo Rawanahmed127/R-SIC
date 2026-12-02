@@ -1,0 +1,11 @@
+LOC   OBJECT CODE   STATEMENT
+0100  (none)         COL1   START 0100   ; directive - no object code
+0100  04010F         BEGIN  LDX   ZERO
+0103  008115         LP     LDA   TAB,X
+0106  2C0112                TIX   CNT
+0109  380103                JLT   LP
+010C  4C0000                RSUB
+010F  000000         ZERO   WORD  0
+0112  000002         CNT    WORD  2
+0115  (none)         TAB    RESW  2   ; reserves 6 bytes - no object code (starts a new Text record)
+011B  (none)                END   BEGIN   ; directive - no object code

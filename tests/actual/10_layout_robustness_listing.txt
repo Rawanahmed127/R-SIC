@@ -1,0 +1,11 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 10 - layout robustness: TAB separators, lower case, blank lines, comments, CRLF
+   2  0000  --            fmt     start   0
+   3
+   4  0000  000009        a       lda     b       . load b
+   5  0003  0C000C                sta     c
+   6  0006  4C0000                rsub
+   7                      . data follows
+   8  0009  FFFFFF        b       word    -1
+   9  000C  --            c       resw    1
+  10  000F  --                    end     a

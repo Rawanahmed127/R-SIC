@@ -1,0 +1,18 @@
+LOC   OBJECT CODE   STATEMENT
+2000  (none)         ALLSEV START 2000   ; directive - no object code
+2000  04201B         START1 LDX   ZERO
+2003  00A02A         LOOP   LDA   TABLE,X
+2006  18201E                ADD   ONE
+2009  0C2027                STA   SUM
+200C  282021                COMP  LIMIT
+200F  2C2024                TIX   COUNT
+2012  382003                JLT   LOOP
+2015  0CA02A                STA   TABLE,X
+2018  4C0000                RSUB
+201B  000000         ZERO   WORD  0
+201E  000001         ONE    WORD  1
+2021  000064         LIMIT  WORD  100
+2024  000003         COUNT  WORD  3
+2027  (none)         SUM    RESW  1   ; reserves 3 bytes - no object code (starts a new Text record)
+202A  (none)         TABLE  RESW  3   ; reserves 9 bytes - no object code (starts a new Text record)
+2033  (none)                END   START1   ; directive - no object code

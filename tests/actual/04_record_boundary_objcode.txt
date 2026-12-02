@@ -1,0 +1,15 @@
+LOC   OBJECT CODE   STATEMENT
+4000  (none)         BOUND  START 4000   ; directive - no object code
+4000  004020         S1     LDA   V1
+4003  184020                ADD   V1
+4006  184020                ADD   V1
+4009  184020                ADD   V1
+400C  184020                ADD   V1
+400F  184020                ADD   V1
+4012  184020                ADD   V1
+4015  184020                ADD   V1
+4018  0C4023                STA   V2
+401B  4142434445     MSG    BYTE  C'ABCDE'
+4020  000001         V1     WORD  1
+4023  (none)         V2     RESW  1   ; reserves 3 bytes - no object code (starts a new Text record)
+4026  (none)                END   S1   ; directive - no object code

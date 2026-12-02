@@ -1,0 +1,10 @@
+SYMBOL TABLE (SYMTAB)
+SYMBOL  ADDRESS  DEFINED-ON-LINE
+W1      4000     4
+W2      4003     5
+W3      4006     6
+C1      4009     7
+C2      400A     8
+C3      400B     9
+H1      400C     10
+H2      400D     11

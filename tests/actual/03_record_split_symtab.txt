@@ -1,0 +1,10 @@
+SYMBOL TABLE (SYMTAB)
+SYMBOL  ADDRESS  DEFINED-ON-LINE
+MAIN    0000     3
+A1      001E     13
+A2      0021     14
+A3      0024     15
+RES     0027     16
+IDX     002A     17
+CNT     002D     18
+TBL     0030     19

@@ -1,0 +1,13 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 2 - WORD (negative), C'' BYTE, X'' BYTE, RESB and RESW gaps in the middle.
+   2  2000  --            DATA    START   2000
+   3  2000  002009        BEGIN   LDA     ALPHA
+   4  2003  0C201D                STA     BETA
+   5  2006  4C0000                RSUB
+   6  2009  FFFFFF        ALPHA   WORD    -1
+   7  200C  48454C4C4F    MSG     BYTE    C'HELLO'
+   8  2011  --            BUF     RESB    10
+   9  201B  F1A2          HEXV    BYTE    X'F1A2'
+  10  201D  --            BETA    RESW    2
+  11  2023  4F4B          LAST    BYTE    C'OK'
+  12  2025  --                    END     BEGIN

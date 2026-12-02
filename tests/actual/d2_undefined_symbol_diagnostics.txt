@@ -1,0 +1,7 @@
+line   2  pass 2  ERROR   UNDEFINED_SYMBOL: Undefined symbol 'MISS'
+             > LDA     MISS
+             Suggested fix: Define the symbol with a label, or correct the spelling.
+line   3  pass 2  ERROR   UNDEFINED_SYMBOL: Undefined symbol 'ALSO'
+             > STA     ALSO
+             Suggested fix: Define the symbol with a label, or correct the spelling.
+Summary: 2 errors, 0 warnings

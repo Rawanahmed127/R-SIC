@@ -1,0 +1,19 @@
+line   2  pass 1  ERROR   INVALID_WORD_VALUE: WORD value '0X10' must be a decimal integer
+             > W1      WORD    0x10
+             Suggested fix: WORD takes decimal only. For hexadecimal data use BYTE X'hex' (even number of digits).
+line   3  pass 1  ERROR   INVALID_WORD_VALUE: WORD value 16777216 does not fit in 24 bits
+             > W2      WORD    16777216
+             Suggested fix: Use a decimal integer that fits in a 24-bit SIC word.
+line   4  pass 1  ERROR   INVALID_BYTE_VALUE: X'...' needs an even number of hexadecimal digits
+             > B1      BYTE    X'ABC'
+             Suggested fix: Use an ASCII C'text' constant or an even-length X'hex' constant.
+line   5  pass 1  ERROR   INVALID_BYTE_VALUE: BYTE operand 'C'AB' must look like C'text' or X'hex'
+             > B2      BYTE    C'AB
+             Suggested fix: Use an ASCII C'text' constant or an even-length X'hex' constant.
+line   6  pass 1  ERROR   INVALID_RESERVATION_SIZE: RESB operand '0' must be a positive decimal integer
+             > R1      RESB    0
+             Suggested fix: Give RESB or RESW a positive decimal integer.
+line   7  pass 1  ERROR   INVALID_RESERVATION_SIZE: RESW operand '-2' must be a positive decimal integer
+             > R2      RESW    -2
+             Suggested fix: Give RESB or RESW a positive decimal integer.
+Summary: 6 errors, 0 warnings

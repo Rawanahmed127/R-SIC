@@ -1,0 +1,13 @@
+line   2  pass 1  ERROR   SYNTAX_ERROR: LDA takes one operand; 'EXTRA' is an extra operand
+             > FIRST   LDA     VALUE, EXTRA
+             Suggested fix: Remove ',EXTRA'. Only ',X' may follow the operand.
+line   3  pass 1  ERROR   INVALID_INDEX_REGISTER: 'Y' is not a valid index register; only X is allowed in SIC
+             > LDA     VALUE,Y
+             Suggested fix: Use SYMBOL,X for indexed addressing.
+line   4  pass 1  ERROR   SYNTAX_ERROR: STA takes one operand (SYMBOL or SYMBOL,X) but 'VALUE,X,Y' has 3
+             > STA     VALUE,X,Y
+             Suggested fix: Remove the extra operand(s). SIC instructions have exactly one operand.
+line   5  pass 1  ERROR   SYNTAX_ERROR: Missing index register after ',' in 'VALUE,'
+             > STA     VALUE,
+             Suggested fix: Write SYMBOL,X for indexed addressing or remove the comma.
+Summary: 4 errors, 0 warnings

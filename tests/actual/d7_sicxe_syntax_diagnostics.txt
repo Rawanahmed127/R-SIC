@@ -1,0 +1,13 @@
+line   2  pass 2  ERROR   INVALID_OPERAND: Operand '#5' uses immediate/indirect addressing, which is SIC/XE only
+             > LDA     #5
+             Suggested fix: Standard SIC has only direct and indexed addressing. Define the value with a labelled WORD and use that label as the operand.
+line   3  pass 2  ERROR   INVALID_OPERAND: Operand '@A' uses immediate/indirect addressing, which is SIC/XE only
+             > LDA     @A
+             Suggested fix: Standard SIC has only direct and indexed addressing. Define the value with a labelled WORD and use that label as the operand.
+line   4  pass 1  ERROR   UNSUPPORTED_OPCODE: Unsupported operation code '+JSUB'
+             > +JSUB   A
+             Suggested fix: '+JSUB' is a SIC/XE feature; this assembler implements standard SIC only.
+line   5  pass 1  ERROR   UNSUPPORTED_OPCODE: Unsupported operation code 'ADDR'
+             > ADDR    A
+             Suggested fix: 'ADDR' is a SIC/XE feature; this assembler implements standard SIC only.
+Summary: 4 errors, 0 warnings

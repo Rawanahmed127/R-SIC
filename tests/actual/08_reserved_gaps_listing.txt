@@ -1,0 +1,15 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 8 - reserved-storage gaps: program STARTS with RESB (first Text record begins
+   2                      . after it), RESW followed by RESB (consecutive reservations = ONE gap), a 1-byte RESB gap.
+   3  0200  --            GAPS    START   0200
+   4  0200  --            BUF     RESB    4
+   5  0204  000213        FIRST   LDA     A1
+   6  0207  0C0200                STA     BUF
+   7  020A  --            GAP1    RESW    2
+   8  0210  --                    RESB    3
+   9  0213  000005        A1      WORD    5
+  10  0216  FF            FLAG    BYTE    X'FF'
+  11  0217  --                    RESB    1
+  12  0218  4F4B          B1      BYTE    C'OK'
+  13  021A  4C0000                RSUB
+  14  021D  --                    END     FIRST

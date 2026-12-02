@@ -1,0 +1,20 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 7 - every required instruction (LDA STA LDX ADD COMP TIX JLT) used once,
+   2                      . indexed addressing, a backward jump (JLT LOOP), a RESW gap after 39 bytes of code/data.
+   3  2000  --            ALLSEV  START   2000
+   4  2000  04201B        START1  LDX     ZERO
+   5  2003  00A02A        LOOP    LDA     TABLE,X
+   6  2006  18201E                ADD     ONE
+   7  2009  0C2027                STA     SUM
+   8  200C  282021                COMP    LIMIT
+   9  200F  2C2024                TIX     COUNT
+  10  2012  382003                JLT     LOOP
+  11  2015  0CA02A                STA     TABLE,X
+  12  2018  4C0000                RSUB
+  13  201B  000000        ZERO    WORD    0
+  14  201E  000001        ONE     WORD    1
+  15  2021  000064        LIMIT   WORD    100
+  16  2024  000003        COUNT   WORD    3
+  17  2027  --            SUM     RESW    1
+  18  202A  --            TABLE   RESW    3
+  19  2033  --                    END     START1

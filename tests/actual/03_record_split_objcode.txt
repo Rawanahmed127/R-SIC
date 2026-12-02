@@ -1,0 +1,20 @@
+LOC   OBJECT CODE   STATEMENT
+0000  (none)         TEST3  START 0   ; directive - no object code
+0000  00001E         MAIN   LDA   A1
+0003  180021                ADD   A2
+0006  180024                ADD   A3
+0009  0C0027                STA   RES
+000C  04002A                LDX   IDX
+000F  188030                ADD   TBL,X
+0012  2C002D                TIX   CNT
+0015  380000                JLT   MAIN
+0018  28001E                COMP  A1
+001B  4C0000                RSUB
+001E  00000A         A1     WORD  10
+0021  000014         A2     WORD  20
+0024  00001E         A3     WORD  30
+0027  (none)         RES    RESW  1   ; reserves 3 bytes - no object code (starts a new Text record)
+002A  000000         IDX    WORD  0
+002D  000003         CNT    WORD  3
+0030  4142434445     TBL    BYTE  C'ABCDE'
+0035  (none)                END   MAIN   ; directive - no object code

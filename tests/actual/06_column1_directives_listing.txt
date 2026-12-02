@@ -1,0 +1,13 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 6 - RSUB and END written in column 1 (no label), lower-case operands,
+   2                      . indexed addressing with a space (TAB , x) and a RESW gap at the end.
+   3  0100  --            COL1    START   0100
+   4  0100  04010F        BEGIN   LDX     ZERO
+   5  0103  008115        LP      LDA     TAB , x
+   6  0106  2C0112                TIX     CNT
+   7  0109  380103                JLT     LP
+   8  010C  4C0000        RSUB
+   9  010F  000000        ZERO    WORD    0
+  10  0112  000002        CNT     WORD    2
+  11  0115  --            TAB     RESW    2
+  12  011B  --            END     BEGIN

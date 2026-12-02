@@ -1,0 +1,16 @@
+LOC   OBJECT CODE   STATEMENT
+1000  (none)         SUM    START 1000   ; directive - no object code
+1000  041018         FIRST  LDX   ZERO
+1003  001018                LDA   ZERO
+1006  189021         LOOP   ADD   TABLE,X
+1009  2C101B                TIX   COUNT
+100C  381006                JLT   LOOP
+100F  28101E                COMP  LIMIT
+1012  0C1030                STA   TOTAL
+1015  4C0000                RSUB
+1018  000000         ZERO   WORD  0
+101B  000005         COUNT  WORD  5
+101E  000064         LIMIT  WORD  100
+1021  (none)         TABLE  RESW  5   ; reserves 15 bytes - no object code (starts a new Text record)
+1030  (none)         TOTAL  RESW  1   ; reserves 3 bytes - no object code (starts a new Text record)
+1033  (none)                END   FIRST   ; directive - no object code

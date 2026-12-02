@@ -1,0 +1,13 @@
+line   2  pass 2  ERROR   UNDEFINED_SYMBOL: Undefined symbol 'NOPE'
+             > LDA     NOPE
+             Suggested fix: Define the symbol with a label, or correct the spelling.
+line   4  pass 1  ERROR   DUPLICATE_LABEL: Duplicate label 'A' (first defined on line 3)
+             > A       WORD    2
+             Suggested fix: Rename one definition so every label is unique.
+line   5  pass 1  ERROR   UNSUPPORTED_OPCODE: Unsupported operation code 'FOO'
+             > FOO     A
+             Suggested fix: Supported instructions: ADD, AND, COMP, DIV, J, JEQ, JGT, JLT, JSUB, LDA, LDCH, LDL, LDX, MUL, OR, RSUB, STA, STCH, STL, STX, SUB, TIX.
+line   6  pass 1  ERROR   INVALID_INDEX_REGISTER: 'Y' is not a valid index register; only X is allowed in SIC
+             > STA     A,Y
+             Suggested fix: Use SYMBOL,X for indexed addressing.
+Summary: 4 errors, 0 warnings

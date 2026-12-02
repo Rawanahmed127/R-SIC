@@ -1,0 +1,4 @@
+line   3  pass 1  ERROR   MISSING_END_DIRECTIVE: Program has no END statement
+             > A       WORD    1
+             Suggested fix: Add END after the final statement.
+Summary: 1 error, 0 warnings

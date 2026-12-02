@@ -1,0 +1,18 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 1 - all 7 required instructions, indexed addressing, forward references,
+   2                      . 33 contiguous object-code bytes (Text record split) and a trailing RESW gap.
+   3  1000  --            SUM     START   1000
+   4  1000  041018        FIRST   LDX     ZERO
+   5  1003  001018                LDA     ZERO
+   6  1006  189021        LOOP    ADD     TABLE,X
+   7  1009  2C101B                TIX     COUNT
+   8  100C  381006                JLT     LOOP
+   9  100F  28101E                COMP    LIMIT
+  10  1012  0C1030                STA     TOTAL
+  11  1015  4C0000                RSUB
+  12  1018  000000        ZERO    WORD    0
+  13  101B  000005        COUNT   WORD    5
+  14  101E  000064        LIMIT   WORD    100
+  15  1021  --            TABLE   RESW    5
+  16  1030  --            TOTAL   RESW    1
+  17  1033  --                    END     FIRST

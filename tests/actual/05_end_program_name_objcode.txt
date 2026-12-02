@@ -1,0 +1,4 @@
+LOC   OBJECT CODE   STATEMENT
+1000  (none)         FORWRD START 1000   ; directive - no object code
+1000  4C0000         FIRST  RSUB
+1003  (none)                END   FORWRD   ; directive - no object code

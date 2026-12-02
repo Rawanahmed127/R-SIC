@@ -1,0 +1,14 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 11 - data edge values: WORD max/min/zero, C' ' C'.' (space and period inside a
+   2                      . character constant are data, not comment), X'00', mixed-case hex, END without operand.
+   3  4000  --            DATA    START   4000
+   4  4000  FFFFFF        W1      WORD    16777215
+   5  4003  800000        W2      WORD    -8388608
+   6  4006  000000        W3      WORD    0
+   7  4009  41            C1      BYTE    C'A'
+   8  400A  20            C2      BYTE    C' '
+   9  400B  2E            C3      BYTE    C'.'
+  10  400C  00            H1      BYTE    X'00'
+  11  400D  0AB1          H2      BYTE    X'0aB1'
+  12  400F  4C0000                RSUB
+  13  4012  --                    END

@@ -1,0 +1,12 @@
+LOC   OBJECT CODE   STATEMENT
+4000  (none)         DATA   START 4000   ; directive - no object code
+4000  FFFFFF         W1     WORD  16777215
+4003  800000         W2     WORD  -8388608
+4006  000000         W3     WORD  0
+4009  41             C1     BYTE  C'A'
+400A  20             C2     BYTE  C' '
+400B  2E             C3     BYTE  C'.'
+400C  00             H1     BYTE  X'00'
+400D  0AB1           H2     BYTE  X'0aB1'
+400F  4C0000                RSUB
+4012  (none)                END   ; directive - no object code

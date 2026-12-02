@@ -1,0 +1,9 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 9 - BYTE constant longer than 30 bytes (40 chars = 40 bytes).
+   2                      . Policy: a constant > 30 bytes is split into 30-byte pieces in its own Text records;
+   3                      . the statement after it starts a new Text record.
+   4  0000  --            BIG     START   0000
+   5  0000  000003                LDA     MSG
+   6  0003  4142434445464748494A4142434445464748494A4142434445464748494A4142434445464748494A  MSG     BYTE    C'ABCDEFGHIJABCDEFGHIJABCDEFGHIJABCDEFGHIJ'
+   7  002B  4C0000                RSUB
+   8  002E  --                    END

@@ -1,0 +1,4 @@
+line   3  pass 1  ERROR   DUPLICATE_LABEL: Duplicate label 'A' (first defined on line 2)
+             > A       STA     B
+             Suggested fix: Rename one definition so every label is unique.
+Summary: 1 error, 0 warnings

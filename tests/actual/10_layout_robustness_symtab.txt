@@ -1,0 +1,5 @@
+SYMBOL TABLE (SYMTAB)
+SYMBOL  ADDRESS  DEFINED-ON-LINE
+A       0000     4
+B       0009     8
+C       000C     9

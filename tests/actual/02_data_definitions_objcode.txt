@@ -1,0 +1,12 @@
+LOC   OBJECT CODE   STATEMENT
+2000  (none)         DATA   START 2000   ; directive - no object code
+2000  002009         BEGIN  LDA   ALPHA
+2003  0C201D                STA   BETA
+2006  4C0000                RSUB
+2009  FFFFFF         ALPHA  WORD  -1
+200C  48454C4C4F     MSG    BYTE  C'HELLO'
+2011  (none)         BUF    RESB  10   ; reserves 10 bytes - no object code (starts a new Text record)
+201B  F1A2           HEXV   BYTE  X'F1A2'
+201D  (none)         BETA   RESW  2   ; reserves 6 bytes - no object code (starts a new Text record)
+2023  4F4B           LAST   BYTE  C'OK'
+2025  (none)                END   BEGIN   ; directive - no object code

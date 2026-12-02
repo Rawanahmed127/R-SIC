@@ -1,0 +1,4 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1  1000  --            FORWRD  START   1000
+   2  1000  4C0000        FIRST   RSUB
+   3  1003  --                    END     FORWRD

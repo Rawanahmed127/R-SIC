@@ -1,0 +1,4 @@
+line   3  pass 1  ERROR   UNSUPPORTED_OPCODE: Unsupported operation code 'FOO'
+             > FOO     X1
+             Suggested fix: Supported instructions: ADD, AND, COMP, DIV, J, JEQ, JGT, JLT, JSUB, LDA, LDCH, LDL, LDX, MUL, OR, RSUB, STA, STCH, STL, STX, SUB, TIX.
+Summary: 1 error, 0 warnings

@@ -1,0 +1,17 @@
+LINE  LOC   OBJECT CODE   SOURCE
+   1                      . TEST 4 - 27 bytes of instructions, then a 5-byte BYTE constant that would make
+   2                      . 32 bytes: the assembler must close the record at 27 bytes and start a new one.
+   3  4000  --            BOUND   START   4000
+   4  4000  004020        S1      LDA     V1
+   5  4003  184020                ADD     V1
+   6  4006  184020                ADD     V1
+   7  4009  184020                ADD     V1
+   8  400C  184020                ADD     V1
+   9  400F  184020                ADD     V1
+  10  4012  184020                ADD     V1
+  11  4015  184020                ADD     V1
+  12  4018  0C4023                STA     V2
+  13  401B  4142434445    MSG     BYTE    C'ABCDE'
+  14  4020  000001        V1      WORD    1
+  15  4023  --            V2      RESW    1
+  16  4026  --                    END     S1

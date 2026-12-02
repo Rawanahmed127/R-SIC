@@ -1,0 +1,13 @@
+LOC   OBJECT CODE   STATEMENT
+0200  (none)         GAPS   START 0200   ; directive - no object code
+0200  (none)         BUF    RESB  4   ; reserves 4 bytes - no object code (starts a new Text record)
+0204  000213         FIRST  LDA   A1
+0207  0C0200                STA   BUF
+020A  (none)         GAP1   RESW  2   ; reserves 6 bytes - no object code (starts a new Text record)
+0210  (none)                RESB  3   ; reserves 3 bytes - no object code (starts a new Text record)
+0213  000005         A1     WORD  5
+0216  FF             FLAG   BYTE  X'FF'
+0217  (none)                RESB  1   ; reserves 1 bytes - no object code (starts a new Text record)
+0218  4F4B           B1     BYTE  C'OK'
+021A  4C0000                RSUB
+021D  (none)                END   FIRST   ; directive - no object code

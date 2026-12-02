@@ -1,0 +1,8 @@
+LOC   OBJECT CODE   STATEMENT
+0000  (none)         FMT    START 0   ; directive - no object code
+0000  000009         A      LDA   B
+0003  0C000C                STA   C
+0006  4C0000                RSUB
+0009  FFFFFF         B      WORD  -1
+000C  (none)         C      RESW  1   ; reserves 3 bytes - no object code (starts a new Text record)
+000F  (none)                END   A   ; directive - no object code
